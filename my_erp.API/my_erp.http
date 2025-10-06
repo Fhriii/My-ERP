@@ -1,0 +1,6 @@
+@my_erp_HostAddress = http://localhost:5243
+
+GET {{my_erp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

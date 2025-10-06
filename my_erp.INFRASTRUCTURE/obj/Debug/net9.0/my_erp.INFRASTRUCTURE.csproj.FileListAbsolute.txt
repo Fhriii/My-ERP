@@ -1,0 +1,15 @@
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\bin\Debug\net9.0\my_erp.INFRASTRUCTURE.deps.json
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\bin\Debug\net9.0\my_erp.INFRASTRUCTURE.dll
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\bin\Debug\net9.0\my_erp.INFRASTRUCTURE.pdb
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\bin\Debug\net9.0\my_erp.DOMAIN.dll
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\bin\Debug\net9.0\my_erp.DOMAIN.pdb
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.csproj.AssemblyReference.cache
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.GeneratedMSBuildEditorConfig.editorconfig
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.AssemblyInfoInputs.cache
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.AssemblyInfo.cs
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.csproj.CoreCompileInputs.cache
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.I.BAD2C6BC.Up2Date
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.dll
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\refint\my_erp.INFRASTRUCTURE.dll
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\my_erp.INFRASTRUCTURE.pdb
+D:\PKL-INTEGRAL\my_erp\my_erp.INFRASTRUCTURE\obj\Debug\net9.0\ref\my_erp.INFRASTRUCTURE.dll
